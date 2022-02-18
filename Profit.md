@@ -1,0 +1,1 @@
+![Overview](screenshots/profit-graph.png)
