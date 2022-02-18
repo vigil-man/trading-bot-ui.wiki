@@ -1,1 +1,1 @@
-![Overview](https://github.com/vigil-man/trading-bot-ui/blob/main/.github/screenshots/overview.png)
+![Overview](screenshots/overview.png)
